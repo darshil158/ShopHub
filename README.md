@@ -41,9 +41,6 @@ MongoDB connected
 4. JWT token generation
 5. Middleware for protected routes
 6. Accessing logged-in user profile
-
-
-
 <img width="1917" height="903" alt="Screenshot 2026-11-30 172848" src="https://github.com/user-attachments/assets/2963c0b7-ef58-47f3-9154-d95f37269fcf" />
 <img width="1917" height="908" alt="Screenshot 2026-11-30 173120" src="https://github.com/user-attachments/assets/eda05c58-95cd-46c3-a8f8-60d8a96a4f12" />
 
