@@ -30,15 +30,34 @@ VITE_API_URL=http://localhost:5001/api
 ### 4. Start MongoDB
 
 ### 5. Run the Server
-Start the Express server:-
+Start the Express server in backend/ :-
 ```
 npm start
 ```
-
 You should see:-
 ```
-Server started on port 5000
-MongoDB connected
+> start
+> node server.js
+
+◇ injected env (7) from .env
+MongoDB Connected: ac-loiai5d-shard-00-01.s3vajil.mongodb.net
+Server running on port 5001
+```
+
+
+and Start the Frontend server in frontend/ :-
+```
+npm run dev
+```
+You should see:-
+```
+> frontend@0.0.0 dev
+> vite
+
+  VITE v8.3.5  ready in 5223 ms
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
 ```
 
 
