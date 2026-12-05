@@ -12,11 +12,19 @@ npm i
 ```
 
 ### 3. Create the `.env` File
-Create a .env file in the jwt-lab/ and add the following variables:=
+Create a .env file in the backend/ and add the following variables:=
 ```
 PORT=5000
 MONGO_URI=mongodb+srv://userid:password@cluster0.hwkxlio.mongodb.net/
-JWT_SECRET=my_super_secret_key_51
+JWT_SECRET=mern-ecommerce-super-secret-key-change-in-production-2026
+CLIENT_URL=http://localhost:5173
+ADMIN_NAME=Store Admin
+ADMIN_EMAIL=test@gmail.com
+ADMIN_PASSWORD=test123!
+```
+and Create a .env file in the frontend/ and add the following variables:=
+```
+VITE_API_URL=http://localhost:5001/api
 ```
 
 ### 4. Start MongoDB
